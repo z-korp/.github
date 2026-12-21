@@ -1,0 +1,34 @@
+name: Work unit
+description: Propose a scoped bug fix, feature, or devex task.
+labels:
+  - triage
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: State the problem, the goal, and who benefits (users or maintainers).
+      placeholder: Describe what is broken or missing and why it matters now.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope & Out-of-scope
+      description: List what this work unit covers and what it explicitly leaves out.
+      placeholder: |
+        In scope:
+        - ...
+
+        Out of scope:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof (Done means)
+      description: Name the observable runtime or command verification that proves completion.
+      placeholder: Exact command, output, or runtime behavior that confirms done.
+    validations:
+      required: true
